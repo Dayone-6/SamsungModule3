@@ -1,5 +1,5 @@
 [versions]
-navigation = "2.8.9"
+navigation = "2.10.2"
 agp = "9.1.0"
 coreKtx = "1.19.1"
 junit = "4.13.2"
