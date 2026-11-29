@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">SamsungModule3</string>
+    <string name="test1">Test1</string>
+    <string name="test1desc">Description 1</string>
+    <string name="test2">Test2</string>
+    <string name="test2desc">Description 1</string>
+    <string name="test3">Test3</string>
+    <string name="test3desc">Description 1</string>
 </resources>
